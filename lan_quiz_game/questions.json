@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is the capital city of Nepal?",
+    "options": ["A. Pokhara", "B. Kathmandu", "C. Lalitpur", "D. Bhaktapur"],
+    "answer": "B"
+  },
+  {
+    "question": "Which mountain is the highest in Nepal and the world?",
+    "options": ["A. K2", "B. Kanchenjunga", "C. Lhotse", "D. Mount Everest"],
+    "answer": "D"
+  },
+  {
+    "question": "Which is the national flower of Nepal?",
+    "options": ["A. Rose", "B. Lotus", "C. Rhododendron", "D. Jasmine"],
+    "answer": "C"
+  },
+  {
+    "question": "In which year did Nepal become a republic?",
+    "options": ["A. 2005", "B. 2006", "C. 2007", "D. 2008"],
+    "answer": "D"
+  },
+  {
+    "question": "Which river is the longest in Nepal?",
+    "options": ["A. Bagmati", "B. Gandaki", "C. Koshi", "D. Karnali"],
+    "answer": "D"
+  },
+  {
+    "question": "Who is considered the 'Light of Asia' born in Lumbini, Nepal?",
+    "options": ["A. Gautam Buddha", "B. Mahavira", "C. Ashoka", "D. Shankaracharya"],
+    "answer": "A"
+  },
+  {
+    "question": "What is the currency of Nepal?",
+    "options": ["A. Rupee", "B. Nepali Dollar", "C. Taka", "D. Ngultrum"],
+    "answer": "A"
+  },
+  {
+    "question": "Which of these is a traditional Nepali festival?",
+    "options": ["A. Diwali", "B. Dashain", "C. Eid", "D. Pongal"],
+    "answer": "B"
+  },
+  {
+    "question": "Who was the first elected Prime Minister of Nepal?",
+    "options": ["A. B. P. Koirala", "B. Pushpa Kamal Dahal", "C. King Tribhuvan", "D. Girija Prasad Koirala"],
+    "answer": "A"
+  },
+  {
+    "question": "What is the name of Nepal’s only international airport (as of 2025)?",
+    "options": ["A. Pokhara Int’l", "B. Bhairahawa Int’l", "C. Tribhuvan Int’l", "D. Janakpur Int’l"],
+    "answer": "C"
+  }
+]
